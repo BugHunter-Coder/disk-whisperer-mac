@@ -276,6 +276,18 @@ export const SITEMAP_PAGES: {
     changefreq: "yearly",
     lastmod: "2026-09-28",
   },
+  {
+    path: "/apps/photo-cleanup/privacy",
+    priority: "0.3",
+    changefreq: "yearly",
+    lastmod: "2026-12-17",
+  },
+  {
+    path: "/apps/photo-cleanup/support",
+    priority: "0.3",
+    changefreq: "monthly",
+    lastmod: "2026-12-17",
+  },
   { path: "/apps/astraai", priority: "0.7", changefreq: "weekly", lastmod: "2026-09-30" },
   { path: "/apps/astraai/privacy", priority: "0.3", changefreq: "yearly", lastmod: "2026-09-30" },
   {

@@ -38,6 +38,8 @@ import { Route as AppsInsectscanIndexRouteImport } from './routes/apps/insectsca
 import { Route as AppsInsectscanPrivacyRouteImport } from './routes/apps/insectscan/privacy'
 import { Route as AppsInsectscanSupportRouteImport } from './routes/apps/insectscan/support'
 import { Route as AppsInsectscanTermsRouteImport } from './routes/apps/insectscan/terms'
+import { Route as AppsPhotoCleanupPrivacyRouteImport } from './routes/apps/photo-cleanup/privacy'
+import { Route as AppsPhotoCleanupSupportRouteImport } from './routes/apps/photo-cleanup/support'
 import { Route as AppsSpriglyIndexRouteImport } from './routes/apps/sprigly/index'
 import { Route as AppsSpriglyPrivacyRouteImport } from './routes/apps/sprigly/privacy'
 import { Route as AppsSpriglySupportRouteImport } from './routes/apps/sprigly/support'
@@ -190,6 +192,16 @@ const AppsInsectscanTermsRoute = AppsInsectscanTermsRouteImport.update({
   path: '/apps/insectscan/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AppsPhotoCleanupPrivacyRoute = AppsPhotoCleanupPrivacyRouteImport.update({
+  id: '/apps/photo-cleanup/privacy',
+  path: '/apps/photo-cleanup/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppsPhotoCleanupSupportRoute = AppsPhotoCleanupSupportRouteImport.update({
+  id: '/apps/photo-cleanup/support',
+  path: '/apps/photo-cleanup/support',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AppsSpriglyIndexRoute = AppsSpriglyIndexRouteImport.update({
   id: '/apps/sprigly/',
   path: '/apps/sprigly/',
@@ -254,6 +266,8 @@ export interface FileRoutesByFullPath {
   '/apps/insectscan/privacy': typeof AppsInsectscanPrivacyRoute
   '/apps/insectscan/support': typeof AppsInsectscanSupportRoute
   '/apps/insectscan/terms': typeof AppsInsectscanTermsRoute
+  '/apps/photo-cleanup/privacy': typeof AppsPhotoCleanupPrivacyRoute
+  '/apps/photo-cleanup/support': typeof AppsPhotoCleanupSupportRoute
   '/apps/sprigly/privacy': typeof AppsSpriglyPrivacyRoute
   '/apps/sprigly/support': typeof AppsSpriglySupportRoute
   '/apps/sprigly/terms': typeof AppsSpriglyTermsRoute
@@ -291,6 +305,8 @@ export interface FileRoutesByTo {
   '/apps/insectscan/privacy': typeof AppsInsectscanPrivacyRoute
   '/apps/insectscan/support': typeof AppsInsectscanSupportRoute
   '/apps/insectscan/terms': typeof AppsInsectscanTermsRoute
+  '/apps/photo-cleanup/privacy': typeof AppsPhotoCleanupPrivacyRoute
+  '/apps/photo-cleanup/support': typeof AppsPhotoCleanupSupportRoute
   '/apps/sprigly/privacy': typeof AppsSpriglyPrivacyRoute
   '/apps/sprigly/support': typeof AppsSpriglySupportRoute
   '/apps/sprigly/terms': typeof AppsSpriglyTermsRoute
@@ -330,6 +346,8 @@ export interface FileRoutesById {
   '/apps/insectscan/privacy': typeof AppsInsectscanPrivacyRoute
   '/apps/insectscan/support': typeof AppsInsectscanSupportRoute
   '/apps/insectscan/terms': typeof AppsInsectscanTermsRoute
+  '/apps/photo-cleanup/privacy': typeof AppsPhotoCleanupPrivacyRoute
+  '/apps/photo-cleanup/support': typeof AppsPhotoCleanupSupportRoute
   '/apps/sprigly/privacy': typeof AppsSpriglyPrivacyRoute
   '/apps/sprigly/support': typeof AppsSpriglySupportRoute
   '/apps/sprigly/terms': typeof AppsSpriglyTermsRoute
@@ -369,6 +387,8 @@ export interface FileRouteTypes {
     | '/apps/insectscan/privacy'
     | '/apps/insectscan/support'
     | '/apps/insectscan/terms'
+    | '/apps/photo-cleanup/privacy'
+    | '/apps/photo-cleanup/support'
     | '/apps/sprigly/privacy'
     | '/apps/sprigly/support'
     | '/apps/sprigly/terms'
@@ -406,6 +426,8 @@ export interface FileRouteTypes {
     | '/apps/insectscan/privacy'
     | '/apps/insectscan/support'
     | '/apps/insectscan/terms'
+    | '/apps/photo-cleanup/privacy'
+    | '/apps/photo-cleanup/support'
     | '/apps/sprigly/privacy'
     | '/apps/sprigly/support'
     | '/apps/sprigly/terms'
@@ -444,6 +466,8 @@ export interface FileRouteTypes {
     | '/apps/insectscan/privacy'
     | '/apps/insectscan/support'
     | '/apps/insectscan/terms'
+    | '/apps/photo-cleanup/privacy'
+    | '/apps/photo-cleanup/support'
     | '/apps/sprigly/privacy'
     | '/apps/sprigly/support'
     | '/apps/sprigly/terms'
@@ -482,6 +506,8 @@ export interface RootRouteChildren {
   AppsInsectscanPrivacyRoute: typeof AppsInsectscanPrivacyRoute
   AppsInsectscanSupportRoute: typeof AppsInsectscanSupportRoute
   AppsInsectscanTermsRoute: typeof AppsInsectscanTermsRoute
+  AppsPhotoCleanupPrivacyRoute: typeof AppsPhotoCleanupPrivacyRoute
+  AppsPhotoCleanupSupportRoute: typeof AppsPhotoCleanupSupportRoute
   AppsSpriglyPrivacyRoute: typeof AppsSpriglyPrivacyRoute
   AppsSpriglySupportRoute: typeof AppsSpriglySupportRoute
   AppsSpriglyTermsRoute: typeof AppsSpriglyTermsRoute
@@ -699,6 +725,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppsInsectscanTermsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/apps/photo-cleanup/privacy': {
+      id: '/apps/photo-cleanup/privacy'
+      path: '/apps/photo-cleanup/privacy'
+      fullPath: '/apps/photo-cleanup/privacy'
+      preLoaderRoute: typeof AppsPhotoCleanupPrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/apps/photo-cleanup/support': {
+      id: '/apps/photo-cleanup/support'
+      path: '/apps/photo-cleanup/support'
+      fullPath: '/apps/photo-cleanup/support'
+      preLoaderRoute: typeof AppsPhotoCleanupSupportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/apps/sprigly/': {
       id: '/apps/sprigly/'
       path: '/apps/sprigly'
@@ -788,6 +828,8 @@ const rootRouteChildren: RootRouteChildren = {
   AppsInsectscanPrivacyRoute: AppsInsectscanPrivacyRoute,
   AppsInsectscanSupportRoute: AppsInsectscanSupportRoute,
   AppsInsectscanTermsRoute: AppsInsectscanTermsRoute,
+  AppsPhotoCleanupPrivacyRoute: AppsPhotoCleanupPrivacyRoute,
+  AppsPhotoCleanupSupportRoute: AppsPhotoCleanupSupportRoute,
   AppsSpriglyPrivacyRoute: AppsSpriglyPrivacyRoute,
   AppsSpriglySupportRoute: AppsSpriglySupportRoute,
   AppsSpriglyTermsRoute: AppsSpriglyTermsRoute,
