@@ -62,6 +62,12 @@ export const sections: {
     body: "CPU, memory, battery, network and disk activity as it happens, plus the apps working your Mac hardest.",
     tint: "sky",
   },
+  {
+    title: "Notch",
+    shortcut: "hover",
+    body: "Hover over your MacBook's notch for CPU, memory and your Claude and ChatGPT Codex 5-hour and weekly limits, with alerts at 80% and 95% and when disk space runs low.",
+    tint: "lilac",
+  },
 ];
 
 /** `exampleGb` values are illustrative, used only for the interactive demo. */
@@ -147,6 +153,7 @@ export const plans: { feature: string; free: boolean }[] = [
   { feature: "Power search across everything you scanned", free: true },
   { feature: "Find large files", free: true },
   { feature: "Live stats: CPU, memory and battery", free: true },
+  { feature: "Notch panel with Claude and ChatGPT usage limits", free: true },
   { feature: "Overview of used and free space", free: true },
   { feature: "See Trash size and empty it in one click", free: true },
   { feature: "Scan your full Mac (entire startup disk)", free: false },
@@ -160,8 +167,12 @@ export type Faq = { q: string; a: string };
 
 export const productFaqs: Faq[] = [
   {
+    q: "Can MacDissect show my Claude and ChatGPT usage limits?",
+    a: "Yes, for free. Hover over your MacBook's notch to see your ChatGPT Codex and Claude 5-hour and weekly limits, with an alert at 80% and 95%. Codex limits come from its local logs; Claude limits are opt-in.",
+  },
+  {
     q: "Does MacDissect upload anything about my files?",
-    a: "No. Scanning and analysis happen entirely on your Mac. The only network request is license activation, which is re-checked about once a day and never includes file names or sizes.",
+    a: "No. Scanning and analysis happen entirely on your Mac. The only network request is license activation, which is re-checked about once a day and never includes file names or sizes. If you turn on Claude limits in the notch, the app also asks Anthropic directly for your usage.",
   },
   {
     q: "Can it delete something important?",

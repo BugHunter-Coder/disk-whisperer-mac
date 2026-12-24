@@ -71,14 +71,31 @@ const sections: { id: string; title: string; body: ReactNode }[] = [
     ),
   },
   {
+    id: "notch",
+    title: "AI usage limits in the notch",
+    body: (
+      <>
+        <p>
+          ChatGPT Codex limits are read from the Codex CLI's log files on your Mac. Nothing is sent
+          anywhere.
+        </p>
+        <p>
+          Claude limits are off until you turn them on in Settings. When on, the app reads the sign-in
+          Claude Code stores in your Keychain (macOS asks you first) and sends it only to Anthropic's
+          own server to fetch your usage percentages. It never reaches us.
+        </p>
+      </>
+    ),
+  },
+  {
     id: "license",
     title: "License activation",
     body: (
       <>
         <p>
-          The only network requests the app makes are to our license server, when you activate or
-          deactivate a license and about every three days to confirm it's still active. Each request
-          contains:
+          Apart from the optional Claude limits in the notch (below), the only network requests the
+          app makes are to our license server, when you activate or deactivate a license and about
+          every three days to confirm it's still active. Each request contains:
         </p>
         <ul>
           <li>your license key;</li>

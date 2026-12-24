@@ -3,6 +3,7 @@
 
 import type { Faq } from "@/components/landing/content";
 import type { GuideSection } from "@/components/landing/guides";
+import { aiLimitsPost } from "@/components/landing/blog-ai-limits";
 
 export type BlogPost = {
   slug: string;
@@ -26,6 +27,7 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  aiLimitsPost,
   {
     slug: "removemacai-delete-apple-intelligence-models",
     metaTitle: "RemoveMacAI: Delete Apple Intelligence Models and Free 12 GB+ – MacDissect",
